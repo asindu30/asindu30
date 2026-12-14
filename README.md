@@ -21,7 +21,7 @@ const asindu = {
   location: "Sri Lanka 🇱🇰",
   education: "University of Sri Jayewardenepura",
   experience: "3+ years",
-  specialties: ["TypeScript", "React.js", "Next.js", "C#"],
+  specialties: ["TypeScript", "React.js", "Next.js", "C#","Python"],
   currentFocus: "Building scalable, performant web applications",
   funFact: "I turn coffee ☕ into clean code 💻",
 };
